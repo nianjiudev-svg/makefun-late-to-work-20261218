@@ -1,0 +1,1 @@
+import os; os.makedirs("/output", exist_ok=True); open("/output/entry.txt", "w", encoding="utf-8").write("Sorry I'm late: my alarm and I are in couples therapy, and today it chose silence as its love language.")
